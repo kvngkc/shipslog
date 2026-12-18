@@ -12,6 +12,7 @@ Keep your project's memory in a few plain files, so the work survives handovers,
 | [`templates/PROJECT.md`](templates/PROJECT.md) | What the product is, who owns it, how you'll know it worked | Once, then rarely |
 | [`templates/STATE.md`](templates/STATE.md) | Where things stand right now | Rewritten every session |
 | [`templates/DECISIONS.md`](templates/DECISIONS.md) | One line per decision, with the reason, kept forever | Each time you decide something |
+| [`templates/PRD.md`](templates/PRD.md) | One-page product requirements for a feature | Before you build something new |
 | [`checklists/PESTEL.md`](checklists/PESTEL.md) | The outside forces (law, money, people, tech) that can sink a software product | Before launch, then every quarter |
 | [`pestel/`](pestel/) | Country notes for PESTEL, written by the community | When you sell somewhere new |
 | [`RULES.md`](RULES.md) | Five working rules that keep the files true | Read once, follow always |
@@ -38,6 +39,8 @@ Never say something is done without proof (a commit, a test result or a link).
 ## Join in
 
 Ship's Log grows with the people who use it. Improve a template, add one, add your country's PESTEL notes, or post what you shipped this week in **Discussions**. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Where this is heading, and how you pick the next step: [ROADMAP.md](ROADMAP.md). Vote in the **Ideas** category in Discussions.
 
 Everything here is free, and always will be.
 
